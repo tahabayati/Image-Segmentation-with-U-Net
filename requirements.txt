@@ -1,0 +1,30 @@
+# Image Segmentation with U-Net - Course Assignment
+# Deep Learning Specialization - Convolutional Neural Networks
+# Week 3 Programming Assignment
+
+# Core Deep Learning Framework
+tensorflow>=2.8.0
+keras>=2.8.0
+
+# Data Processing and Analysis
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Image Processing
+imageio>=2.19.0
+Pillow>=8.3.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Jupyter Notebook Support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Additional Utilities
+termcolor>=1.1.0
+tqdm>=4.62.0
+
+# Optional: For enhanced visualization
+plotly>=5.0.0
